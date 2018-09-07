@@ -18,7 +18,11 @@
 
 ## 明辨世情
 
-# 按字母 [C](_C)
+# 按字母 
+
+[C](https://github.com/andrewyu0222/My-Brain/wiki#c)
+
+[C](#c)
 ## C
 
 
